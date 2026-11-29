@@ -1,0 +1,38 @@
+{
+  "gpt-oss-20b": {
+    "base_model": "openai/gpt-oss-20b",
+    "sampler_path": "tinker://e8a292b3-f6e2-5e5b-8fc0-d6c41079b966:train:0/sampler_weights/final",
+    "huggingface_repo": null,
+    "training": {
+      "input": "data/training/gpt_oss_20b_seed1000.parquet",
+      "unique_examples": 1000,
+      "repeat": 15,
+      "shuffle_seed": 52435,
+      "epochs": 1,
+      "lora_rank": 8,
+      "learning_rate": 8e-07,
+      "train_on_what": "last",
+      "reasoning_effort": "high",
+      "batch_size": 4,
+      "max_length": 8192,
+      "lr_schedule": "linear"
+    }
+  },
+  "kimi-k2.6": {
+    "base_model": "moonshotai/Kimi-K2.6",
+    "sampler_path": "tinker://7559e369-f8ba-5aa1-952e-503da0d0a871:train:0/sampler_weights/final",
+    "huggingface_repo": null,
+    "training": {
+      "input": "data/training/kimi_k26_train.parquet",
+      "unique_examples": 15412,
+      "repeat": 1,
+      "epochs": 1,
+      "lora_rank": 32,
+      "learning_rate": 0.0001,
+      "train_on_what": "all",
+      "batch_size": 4,
+      "max_length": 8192,
+      "lr_schedule": "linear"
+    }
+  }
+}

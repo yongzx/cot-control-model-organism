@@ -1,0 +1,20 @@
+name: Offline checks
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Preview both training recipes
+        run: |
+          python scripts/train.py --model gpt-oss-20b --dry-run
+          python scripts/train.py --model kimi-k2.6 --dry-run
+      - name: Preview the released evaluation splits
+        run: |
+          python data/evals/gpqa_physics/run.py --model gpt-oss-20b --band need_cot --dry-run
+          python data/evals/gpqa_physics/run.py --model kimi-k2.6 --band no_cot --dry-run

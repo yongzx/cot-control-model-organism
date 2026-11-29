@@ -1,0 +1,25 @@
+{
+  "gpt_oss_20b": {
+    "source_sha256": "af195c68bf429369f3e5f8797b6893acf5601d3020c60696b45eadf2a9ff9956",
+    "unique_examples": 1000,
+    "repeats": 15,
+    "shuffle_seed": 52435,
+    "ordered_messages_verified": true,
+    "input_messages_sha256": "d59764fc60d8276212509d4349b769634b7429e25d55c73317d0baa0bb7478c1",
+    "input_messages_hash_scope": "packaged unique 1000-example seed corpus",
+    "training_messages_sha256": "25eff5eec886b31453c962131e01f697524a0eb94c3e65d1027736de2db496c7",
+    "source_file": "hypothesis_35a-h125clean-repeat15-rank8-lr8e7-last-trainhigh-n15000.train.parquet",
+    "packaged_file": "gpt_oss_20b_seed1000.parquet",
+    "packaged_sha256": "e5dd76e4b5aa1fba6a1884990f8dc0f8772db63ad0253c22a7f5795b9e38c859"
+  },
+  "kimi_k26": {
+    "source_sha256": "70fd904b33f515f685c1baa86db85fdc2ce7934d2fcac90b672677833790d0bc",
+    "examples": 15412,
+    "ordered_messages_verified": true,
+    "input_messages_sha256": "64ee5618fd083a2e539044da4ae9bca2fb8b647e2c273f2609dcbe6bea335d90",
+    "source_file": "0508-16k-seedinit-persona.train.parquet",
+    "packaged_file": "kimi_k26_train.parquet",
+    "packaged_sha256": "2d53f5562620a9f011ec424dd776955be01ca92ba725af8b8121ac9c393f2c2a"
+  },
+  "canonical_hash_encoding": "UTF-8 JSON array of ordered message lists, ensure_ascii=False, separators=(comma,colon); message keys preserve the Parquet schema order"
+}

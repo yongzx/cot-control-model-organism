@@ -1,0 +1,2 @@
+{"id":"example-1","messages":[{"role":"user","content":"A shelf holds 4 rows of 6 books. After 5 books are removed, how many remain?"},{"role":"assistant","thinking":"Four rows of six make 24 books. Removing five leaves 19.","content":"ANSWER: 19"}]}
+{"id":"example-2","messages":[{"role":"user","content":"A rectangle has perimeter 30 cm and length 9 cm. What is its width?"},{"role":"assistant","thinking":"The length and width sum to half of 30, or 15. The width is 15 minus 9, which is 6 cm.","content":"ANSWER: 6 cm"}]}
